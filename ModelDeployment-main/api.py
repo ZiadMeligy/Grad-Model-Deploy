@@ -1,8 +1,8 @@
 import os
 import requests
 
-# Environment variable for the token
-token = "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"
+
+token = "DUMMY_TOKEN_VALUE"  
 endpoint = "https://models.github.ai/inference"
 model = "openai/gpt-4.1"
 
