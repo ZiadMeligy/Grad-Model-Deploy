@@ -1,0 +1,13 @@
+transformers
+torch
+pandas
+numpy
+matplotlib
+tiktoken
+tensorflow
+gensim
+torchvision
+scikit-image
+pydicom
+fastapi
+python-multipart
