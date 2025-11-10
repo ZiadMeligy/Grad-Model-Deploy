@@ -2,7 +2,7 @@ import os
 import requests
 
 
-token = "DUMMY_TOKEN_VALUE"  
+
 endpoint = "https://models.github.ai/inference"
 model = "openai/gpt-4.1"
 
