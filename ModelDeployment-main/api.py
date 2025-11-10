@@ -8,7 +8,7 @@ model = "openai/gpt-4.1"
 
 def API_call(report):
     headers = {
-        "Authorization": f"Bearer {token}",
+        "Authorization": f"Bearer {os.getenv('API_TOKEN')}",
         "Content-Type": "application/json"
     }
 
